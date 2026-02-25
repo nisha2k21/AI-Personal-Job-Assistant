@@ -1,0 +1,58 @@
+{
+  "personal": {
+    "name": "Nisha Kumari",
+    "email": "nisha2k21gce@gmail.com",
+    "phone": "+91 9708828336",
+    "location": "Gurugram, Haryana, India",
+    "linkedin": "https://linkedin.com/in/nisha-kumari",
+    "github":   "https://github.com/nisha-kumari",
+    "twitter":  "https://twitter.com/nisha-kumari",
+    "portfolio": ""
+  },
+  "job_preferences": {
+    "target_roles": [
+      "Gen AI Engineer",
+      "AI Developer",
+      "ML Engineer",
+      "Data Analyst",
+      "LLM Engineer",
+      "AI Analyst",
+      "Prompt Engineer"
+    ],
+    "preferred_locations": [
+      "Gurugram", "Delhi NCR", "Bengaluru", 
+      "Hyderabad", "Remote", "Hybrid"
+    ],
+    "experience_level": "fresher / 0-2 years",
+    "min_salary_lpa": 8,
+    "max_salary_lpa": 20,
+    "job_type": ["fulltime"],
+    "preferred_companies": [
+      "Google", "Microsoft", "Wipro AI", "Infosys Topaz",
+      "TCS Pace Port", "Deloitte", "Barclays", "Razorpay"
+    ],
+    "avoid_companies": [],
+    "notice_period_days": 0,
+    "open_to_relocation": true
+  },
+  "skills": {
+    "gen_ai": ["LangChain", "LangGraph", "Gemini API", 
+               "Vertex AI", "RAG", "Prompt Engineering"],
+    "ml": ["Python", "Scikit-learn", "Pandas", "FastAPI"],
+    "cloud": ["GCP", "Cloud Run", "BigQuery", "Docker"],
+    "analytics": ["Power BI", "Tableau", "SQL", "QGIS", 
+                  "LiDAR360"]
+  },
+  "experience_summary": "9 months LiDAR data analyst at Yamaha Motor Solutions. 2 years quantitative research consultant at WorldQuant (150+ predictive models). Google Generation Scholar 2023. Grace Hopper Scholar 2024.",
+  "education": "B.Tech EEE, Gaya College of Engineering, 2025",
+  "resume_path": "data/resume.pdf",
+  "search_keywords": [
+    "Gen AI engineer fresher",
+    "LLM developer entry level",
+    "AI analyst 0-1 years",
+    "Gemini Vertex AI developer",
+    "machine learning engineer fresher India",
+    "data analyst AI Gurugram",
+    "generative AI jobs India 2025"
+  ]
+}

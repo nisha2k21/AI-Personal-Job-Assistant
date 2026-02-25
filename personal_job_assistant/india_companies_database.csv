@@ -1,0 +1,141 @@
+company,sector,hq,type,size,website,career_page,ai_hiring,priority
+Google India,Big Tech MNC,Bengaluru,MNC,10000+,https://careers.google.com,https://careers.google.com/jobs/results/?location=India,Yes,High
+Microsoft India,Big Tech MNC,Hyderabad,MNC,10000+,https://microsoft.com/en-in,https://jobs.careers.microsoft.com/global/en/search?lc=India,Yes,High
+Amazon India (AWS),Big Tech MNC,Bengaluru,MNC,10000+,https://amazon.in,https://www.amazon.jobs/en/search?base_query=&loc_query=India,Yes,High
+Meta India,Big Tech MNC,Gurugram,MNC,1000+,https://meta.com,https://www.metacareers.com/locations/india/,Yes,High
+Apple India,Big Tech MNC,Bengaluru,MNC,1000+,https://apple.com/in,https://jobs.apple.com/en-us/search?location=india,Yes,High
+IBM India,Big Tech MNC,Bengaluru,MNC,10000+,https://ibm.com/in-en,https://www.ibm.com/careers/in-en/,Yes,High
+Salesforce India,Big Tech MNC,Hyderabad,MNC,5000+,https://salesforce.com,https://careers.salesforce.com/en/jobs/?search=&location=India,Yes,High
+Adobe India,Big Tech MNC,Noida,MNC,5000+,https://adobe.com,https://careers.adobe.com/us/en/search-results?keywords=&location=India,Yes,High
+Oracle India,Big Tech MNC,Bengaluru,MNC,10000+,https://oracle.com/in,https://careers.oracle.com/jobs/#en/sites/jobsearch/jobs?keyword=&location=India,Yes,High
+SAP India,Big Tech MNC,Bengaluru,MNC,10000+,https://sap.com/india,https://jobs.sap.com/search/?q=&locationsearch=India,Yes,High
+Cisco India,Big Tech MNC,Bengaluru,MNC,10000+,https://cisco.com/c/en_in,https://jobs.cisco.com/jobs/SearchJobs/?3_80_3=2390741,Yes,Medium
+Intel India,Big Tech MNC,Bengaluru,MNC,5000+,https://intel.com/content/www/in/en,https://jobs.intel.com/en/search#q=&t=Jobs&sort=relevancy&f:country=[India],Yes,Medium
+NVIDIA India,Big Tech MNC,Pune,MNC,2000+,https://nvidia.com/en-in,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?locationCountry=a30a87ed25634629aa6c3958aa2b91ab,Yes,High
+Qualcomm India,Big Tech MNC,Hyderabad,MNC,5000+,https://qualcomm.com,https://careers.qualcomm.com/careers/search?location=India,Yes,Medium
+TCS (Tata Consultancy Services),Indian IT Giant,Mumbai,Indian Listed,600000+,https://tcs.com,https://ibegin.tcs.com/iBegin/,Yes,High
+Infosys,Indian IT Giant,Bengaluru,Indian Listed,340000+,https://infosys.com,https://career.infosys.com/joblist,Yes,High
+Wipro,Indian IT Giant,Bengaluru,Indian Listed,260000+,https://wipro.com,https://careers.wipro.com/careers-home/,Yes,High
+HCL Technologies,Indian IT Giant,Noida,Indian Listed,225000+,https://hcltech.com,https://www.hcltech.com/careers,Yes,High
+Tech Mahindra,Indian IT Giant,Pune,Indian Listed,160000+,https://techmahindra.com,https://careers.techmahindra.com/,Yes,High
+Mphasis,Indian IT Giant,Bengaluru,Indian Listed,35000+,https://mphasis.com,https://careers.mphasis.com/,Yes,Medium
+LTIMindtree,Indian IT Giant,Mumbai,Indian Listed,85000+,https://ltimindtree.com,https://www.ltimindtree.com/careers/,Yes,High
+Persistent Systems,Indian IT Giant,Pune,Indian Listed,23000+,https://persistent.com,https://www.persistent.com/careers/,Yes,Medium
+Hexaware Technologies,Indian IT Giant,Mumbai,Indian Listed,30000+,https://hexaware.com,https://hexaware.com/careers/,Yes,Medium
+Zensar Technologies,Indian IT Giant,Pune,Indian Listed,10000+,https://zensar.com,https://www.zensar.com/careers,Yes,Medium
+Coforge,Indian IT Giant,Noida,Indian Listed,25000+,https://coforge.com,https://www.coforge.com/careers,Yes,Medium
+Mastech Digital,Indian IT Giant,Bengaluru,Indian Listed,5000+,https://mastechdigital.com,https://www.mastechdigital.com/careers/,Yes,Low
+Cyient,Indian IT Giant,Hyderabad,Indian Listed,15000+,https://cyient.com,https://www.cyient.com/careers,No,Low
+KPIT Technologies,Indian IT Giant,Pune,Indian Listed,13000+,https://kpit.com,https://www.kpit.com/careers/,No,Low
+Sasken Technologies,Indian IT Giant,Bengaluru,Indian Listed,3000+,https://sasken.com,https://www.sasken.com/careers,No,Low
+Fractal Analytics,AI/ML Company,Mumbai,Indian Startup,4000+,https://fractal.ai,https://fractal.ai/careers/,Yes,High
+Mu Sigma,AI/ML Company,Bengaluru,Indian Startup,4000+,https://mu-sigma.com,https://www.mu-sigma.com/careers,Yes,High
+Sigmoid Analytics,AI/ML Company,Bengaluru,Indian Startup,1000+,https://sigmoid.com,https://www.sigmoid.com/careers/,Yes,High
+Quantiphi,AI/ML Company,Mumbai,Indian Startup,2000+,https://quantiphi.com,https://quantiphi.com/careers/,Yes,High
+ThoughtWorks India,AI/ML Company,Bengaluru,MNC,12000+,https://thoughtworks.com,https://www.thoughtworks.com/en-in/careers/jobs,Yes,High
+DataWeave,AI/ML Company,Bengaluru,Indian Startup,500+,https://dataweave.com,https://dataweave.com/careers,Yes,Medium
+Skit.ai,AI/ML Company,Bengaluru,Indian Startup,200+,https://skit.ai,https://skit.ai/careers/,Yes,High
+Observe.AI,AI/ML Company,Bengaluru,Indian Startup,500+,https://observe.ai,https://www.observe.ai/careers/,Yes,High
+Mad Street Den (Vue.ai),AI/ML Company,Chennai,Indian Startup,300+,https://vue.ai,https://vue.ai/careers/,Yes,High
+Haptik (Reliance),AI/ML Company,Mumbai,Indian Startup,500+,https://haptik.ai,https://haptik.ai/careers/,Yes,High
+Sprinklr India,AI/ML Company,Bengaluru,MNC,3000+,https://sprinklr.com,https://www.sprinklr.com/careers/,Yes,High
+Ola Krutrim (AI),AI/ML Company,Bengaluru,Indian Startup,200+,https://krutrim.com,https://krutrim.com/careers,Yes,High
+Sarvam AI,AI/ML Company,Bengaluru,Indian Startup,100+,https://sarvam.ai,https://sarvam.ai/careers,Yes,High
+Nference,AI/ML Company,Bengaluru,Indian Startup,300+,https://nference.ai,https://nference.ai/careers/,Yes,Medium
+Uniphore,AI/ML Company,Chennai,Indian Startup,700+,https://uniphore.com,https://www.uniphore.com/company/careers/,Yes,High
+Vernacular.ai,AI/ML Company,Bengaluru,Indian Startup,200+,https://vernacular.ai,https://vernacular.ai/careers,Yes,High
+Locus.sh,AI/ML Company,Bengaluru,Indian Startup,500+,https://locus.sh,https://locus.sh/careers/,Yes,Medium
+Arya.ai,AI/ML Company,Mumbai,Indian Startup,100+,https://arya.ai,https://arya.ai/careers,Yes,High
+Deloitte India,Consulting/Big4,Mumbai,MNC,60000+,https://www2.deloitte.com/in,https://jobs2.deloitte.com/in/en,Yes,High
+PwC India,Consulting/Big4,Mumbai,MNC,50000+,https://pwc.in,https://www.pwc.in/careers.html,Yes,High
+EY India (Ernst & Young),Consulting/Big4,Gurugram,MNC,55000+,https://ey.com/en_in,https://careers.ey.com/ey/search/#?query=&orgIds=486&alp=6252001&alt=4&alp=1269750&alt=1,Yes,High
+KPMG India,Consulting/Big4,Gurugram,MNC,30000+,https://kpmg.com/in,https://kpmg.com/in/en/home/careers.html,Yes,High
+McKinsey India,Consulting/Big4,New Delhi,MNC,3000+,https://mckinsey.com,https://www.mckinsey.com/careers/search-jobs#q=&location=India,Yes,High
+BCG India,Consulting/Big4,Mumbai,MNC,2000+,https://bcg.com/offices/india,https://careers.bcg.com/job-search?office=India,Yes,High
+Accenture India,Consulting/Big4,Mumbai,MNC,300000+,https://accenture.com/in-en,https://www.accenture.com/in-en/careers/jobsearch?jk=&sb=0&pg=1&is_rj=0&ct=India,Yes,High
+Capgemini India,Consulting/Big4,Mumbai,MNC,180000+,https://capgemini.com/in-en,https://www.capgemini.com/in-en/careers/,Yes,High
+Cognizant India,Consulting/Big4,Chennai,MNC,350000+,https://cognizant.com,https://careers.cognizant.com/global/en,Yes,High
+JP Morgan India,Banking/Finance,Mumbai,MNC,50000+,https://jpmorgan.com,https://careers.jpmorgan.com/us/en/home#jobs?search=&location=India,Yes,High
+Goldman Sachs India,Banking/Finance,Bengaluru,MNC,10000+,https://goldmansachs.com,https://higher.gs.com/roles?search=data%20analyst&location=India,Yes,High
+Morgan Stanley India,Banking/Finance,Mumbai,MNC,5000+,https://morganstanley.com,https://www.morganstanley.com/people-opportunities/students-graduates/programs,Yes,High
+Barclays India,Banking/Finance,Pune,MNC,20000+,https://barclays.in,https://search.jobs.barclays/jobs/?q=&location=India,Yes,High
+Deutsche Bank India,Banking/Finance,Mumbai,MNC,10000+,https://db.com/india,https://careers.db.com/search/#/q=/location/India/,Yes,High
+Razorpay,Banking/Finance,Bengaluru,Indian Unicorn,3000+,https://razorpay.com,https://razorpay.com/jobs/,Yes,High
+PhonePe,Banking/Finance,Bengaluru,Indian Unicorn,4000+,https://phonepe.com,https://phonepe.com/en/careers.html,Yes,High
+Paytm,Banking/Finance,Noida,Indian Listed,10000+,https://paytm.com,https://paytm.com/careers/,Yes,Medium
+CRED,Banking/Finance,Bengaluru,Indian Unicorn,1000+,https://cred.club,https://careers.cred.club/,Yes,High
+BharatPe,Banking/Finance,New Delhi,Indian Unicorn,2000+,https://bharatpe.com,https://bharatpe.com/careers,Yes,Medium
+Groww,Banking/Finance,Bengaluru,Indian Unicorn,1500+,https://groww.in,https://groww.in/careers,Yes,High
+Zerodha,Banking/Finance,Bengaluru,Indian Startup,1000+,https://zerodha.com,https://zerodha.com/careers/,Yes,High
+Upstox,Banking/Finance,Mumbai,Indian Startup,500+,https://upstox.com,https://upstox.com/careers/,Yes,Medium
+Flipkart,E-Commerce,Bengaluru,Indian Unicorn,30000+,https://flipkart.com,https://www.flipkartcareers.com/#!/,Yes,High
+Meesho,E-Commerce,Bengaluru,Indian Unicorn,3000+,https://meesho.com,https://meesho.io/careers,Yes,High
+Myntra,E-Commerce,Bengaluru,Indian Listed,5000+,https://myntra.com,https://careers.myntra.com/,Yes,High
+Nykaa,E-Commerce,Mumbai,Indian Listed,5000+,https://nykaa.com,https://careers.nykaa.com/,Yes,Medium
+Snapdeal,E-Commerce,Gurugram,Indian Startup,3000+,https://snapdeal.com,https://www.snapdeal.com/info/careers,No,Low
+Udaan,E-Commerce,Bengaluru,Indian Unicorn,5000+,https://udaan.com,https://udaan.com/careers.html,Yes,Medium
+BYJU's,EdTech,Bengaluru,Indian Unicorn,20000+,https://byjus.com,https://byjus.com/careers/,Yes,Medium
+Unacademy,EdTech,Bengaluru,Indian Unicorn,5000+,https://unacademy.com,https://unacademy.com/careers,Yes,Medium
+upGrad,EdTech,Mumbai,Indian Unicorn,4000+,https://upgrad.com,https://www.upgrad.com/careers/,Yes,High
+Scaler (InterviewBit),EdTech,Bengaluru,Indian Startup,1000+,https://scaler.com,https://www.scaler.com/careers/,Yes,High
+Great Learning,EdTech,Bengaluru,Indian Startup,2000+,https://greatlearning.in,https://www.greatlearning.in/careers,Yes,Medium
+Coursera India,EdTech,Bengaluru,MNC,500+,https://coursera.org,https://careers.coursera.org/#jobs,Yes,Medium
+Practo,HealthTech,Bengaluru,Indian Startup,2000+,https://practo.com,https://practo.com/company/jobs,Yes,Medium
+PharmEasy,HealthTech,Mumbai,Indian Unicorn,5000+,https://pharmeasy.in,https://pharmeasy.in/careers,Yes,Medium
+1mg (Tata),HealthTech,Gurugram,Indian Startup,2000+,https://1mg.com,https://www.1mg.com/careers,Yes,Medium
+Niramai Health,HealthTech,Bengaluru,Indian Startup,100+,https://niramai.com,https://niramai.com/careers/,Yes,High
+Innovaccer,HealthTech,Noida,Indian Unicorn,1000+,https://innovaccer.com,https://innovaccer.com/company/careers/,Yes,High
+Ola Electric,Mobility,Bengaluru,Indian Listed,5000+,https://olaelectric.com,https://olaelectric.com/careers,Yes,High
+Rapido,Mobility,Bengaluru,Indian Unicorn,2000+,https://rapido.bike,https://rapido.bike/careers/,Yes,Medium
+Zomato,Mobility,Gurugram,Indian Listed,5000+,https://zomato.com,https://www.zomato.com/careers,Yes,High
+Swiggy,Mobility,Bengaluru,Indian Listed,5000+,https://swiggy.com,https://careers.swiggy.com/,Yes,High
+Delhivery,Mobility,Gurugram,Indian Listed,10000+,https://delhivery.com,https://www.delhivery.com/careers/,Yes,Medium
+Shadowfax,Mobility,Bengaluru,Indian Startup,1000+,https://shadowfax.in,https://shadowfax.in/careers,Yes,Low
+Porter,Mobility,Bengaluru,Indian Startup,1000+,https://porter.in,https://porter.in/careers,Yes,Low
+Zoho Corporation,Cloud/SaaS,Chennai,Indian Private,12000+,https://zoho.com,https://careers.zohocorp.com/,Yes,High
+Freshworks,Cloud/SaaS,Chennai,Indian Listed,5000+,https://freshworks.com,https://careers.freshworks.com/,Yes,High
+Chargebee,Cloud/SaaS,Chennai,Indian Unicorn,1000+,https://chargebee.com,https://www.chargebee.com/careers/,Yes,High
+CleverTap,Cloud/SaaS,Mumbai,Indian Unicorn,1000+,https://clevertap.com,https://clevertap.com/careers/,Yes,High
+MoEngage,Cloud/SaaS,Bengaluru,Indian Unicorn,800+,https://moengage.com,https://www.moengage.com/careers/,Yes,High
+Postman,Cloud/SaaS,Bengaluru,Indian Unicorn,500+,https://postman.com,https://www.postman.com/company/careers/,Yes,High
+Hasura,Cloud/SaaS,Bengaluru,Indian Startup,300+,https://hasura.io,https://hasura.io/careers/,Yes,High
+BrowserStack,Cloud/SaaS,Mumbai,Indian Unicorn,1000+,https://browserstack.com,https://www.browserstack.com/careers,Yes,High
+Druva,Cloud/SaaS,Pune,Indian Unicorn,1000+,https://druva.com,https://www.druva.com/careers/,Yes,Medium
+Whatfix,Cloud/SaaS,Bengaluru,Indian Unicorn,700+,https://whatfix.com,https://whatfix.com/careers/,Yes,Medium
+Kissflow,Cloud/SaaS,Chennai,Indian Startup,300+,https://kissflow.com,https://kissflow.com/careers/,Yes,Low
+LeadSquared,Cloud/SaaS,Bengaluru,Indian Startup,1000+,https://leadsquared.com,https://www.leadsquared.com/careers/,Yes,Medium
+ISRO,Defence/Space,Bengaluru,Government,16000+,https://isro.gov.in,https://www.isro.gov.in/careers.html,Yes,High
+DRDO,Defence/Space,New Delhi,Government,30000+,https://drdo.gov.in,https://www.drdo.gov.in/careers,Yes,Medium
+Pixxel Space,Defence/Space,Bengaluru,Indian Startup,200+,https://pixxel.space,https://pixxel.space/careers,Yes,High
+Agnikul Cosmos,Defence/Space,Chennai,Indian Startup,200+,https://agnikul.in,https://agnikul.in/careers/,No,Low
+Skyroot Aerospace,Defence/Space,Hyderabad,Indian Startup,200+,https://skyroot.in,https://skyroot.in/careers/,No,Low
+Tiger Analytics,Data Analytics,Chennai,Indian Private,2000+,https://tigeranalytics.com,https://tigeranalytics.com/careers/,Yes,High
+Absolutdata,Data Analytics,Gurugram,Indian Private,500+,https://absolutdata.com,https://absolutdata.com/company/careers/,Yes,Medium
+LatentView Analytics,Data Analytics,Chennai,Indian Listed,3000+,https://latentview.com,https://latentview.com/careers/,Yes,High
+Crayon Data,Data Analytics,Chennai,Indian Startup,200+,https://crayondata.com,https://crayondata.com/careers/,Yes,High
+Analytics Vidhya,Data Analytics,Noida,Indian Startup,200+,https://analyticsvidhya.com,https://www.analyticsvidhya.com/careers/,Yes,High
+Manthan Systems,Data Analytics,Bengaluru,Indian Startup,1000+,https://manthan.com,https://manthan.com/careers/,Yes,Medium
+Subex,Data Analytics,Bengaluru,Indian Listed,1000+,https://subex.com,https://www.subex.com/company/careers/,Yes,Low
+SatSure,Geospatial/Remote Sensing,Bengaluru,Indian Startup,200+,https://satsure.co,https://satsure.co/careers/,Yes,High
+Skylark Drones,Geospatial/Remote Sensing,Bengaluru,Indian Startup,100+,https://skylarkdrones.com,https://skylarkdrones.com/careers/,Yes,High
+ideaForge Technology,Geospatial/Remote Sensing,Mumbai,Indian Listed,500+,https://ideaforge.co.in,https://ideaforge.co.in/careers/,Yes,High
+Esri India,Geospatial/Remote Sensing,Noida,MNC,500+,https://esriindia.com,https://esriindia.com/company/careers/,Yes,High
+Genesys International,Geospatial/Remote Sensing,Mumbai,Indian Listed,1000+,https://genesysinternational.com,https://genesysinternational.com/careers/,Yes,High
+MapmyIndia (CE Info Systems),Geospatial/Remote Sensing,New Delhi,Indian Listed,1000+,https://mapmyindia.com,https://www.mapmyindia.com/about/career,Yes,High
+RMSI,Geospatial/Remote Sensing,Noida,Indian Private,2000+,https://rmsi.com,https://www.rmsi.com/careers/,Yes,High
+Dhruva Space,Geospatial/Remote Sensing,Hyderabad,Indian Startup,100+,https://dhruvaspace.com,https://dhruvaspace.com/careers/,Yes,High
+Tata Motors,Automobile,Mumbai,Indian Listed,80000+,https://tatamotors.com,https://www.tatamotors.com/careers/,Yes,Medium
+Mahindra & Mahindra,Automobile,Mumbai,Indian Listed,40000+,https://mahindra.com,https://jobs.mahindra.com/,Yes,Medium
+Bosch India,Automobile,Bengaluru,MNC,32000+,https://bosch.in,https://www.bosch.in/our-company/working-at-bosch/,Yes,Medium
+Yamaha Motor India,Automobile,Faridabad,MNC,5000+,https://yamaha-motor-india.com,https://www.yamaha-motor-india.com/careers.html,No,Low
+Ather Energy,Automobile,Bengaluru,Indian Unicorn,2000+,https://atherenergy.com,https://atherenergy.com/careers,Yes,High
+Dream11,Gaming/Media,Mumbai,Indian Unicorn,2000+,https://dream11.com,https://www.dreamplug.in/careers,Yes,High
+MPL (Mobile Premier League),Gaming/Media,Bengaluru,Indian Unicorn,1000+,https://mpl.live,https://mpl.live/careers/,Yes,Medium
+Nazara Technologies,Gaming/Media,Mumbai,Indian Listed,1000+,https://nazara.com,https://nazara.com/careers/,Yes,Medium
+Hotstar (Disney+ Hotstar),Gaming/Media,Mumbai,MNC,3000+,https://hotstar.com,https://careers.hotstar.com/,Yes,High
+InMobi,Gaming/Media,Bengaluru,Indian Unicorn,2000+,https://inmobi.com,https://www.inmobi.com/company/careers/,Yes,High
+Naukri (Info Edge),HR Tech,Noida,Indian Listed,5000+,https://naukri.com,https://careers.infoedge.in/,Yes,Medium
+Darwinbox,HR Tech,Hyderabad,Indian Unicorn,1000+,https://darwinbox.com,https://darwinbox.com/careers,Yes,High
+Keka HR,HR Tech,Hyderabad,Indian Startup,500+,https://keka.com,https://www.keka.com/careers/,Yes,Medium
+HackerEarth,HR Tech,Bengaluru,Indian Startup,300+,https://hackerearth.com,https://www.hackerearth.com/company/careers/,Yes,Medium
+iimjobs (Xpheno),HR Tech,Bengaluru,Indian Startup,500+,https://iimjobs.com,https://iimjobs.com/j/careers-at-iimjobs/,Yes,Low
